@@ -23,7 +23,8 @@ services:
     environment:
       - TZ
     volumes:
-      - $VOLUME_DIR/homeassistant:/config
+      - $VOLUME_DIR/homeassistant/media:/media
+      - $VOLUME_DIR/homeassistant/config:/config
       - $BACKUP_DIR/homeassistant:/config/backups
       - $STACKS_DIR/.git:/config/.homeserver-docker/.git:ro
     labels:
