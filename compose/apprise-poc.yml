@@ -3,7 +3,7 @@ services:
     profiles:
       - disabled
     container_name: apprise-api
-    image: lscr.io/linuxserver/apprise-api:2.2.0@sha256:c8441cc02c95b74819ddcda53c62b3a7f1d6a3a4a6d215761d9bcd53355d07c3
+    image: lscr.io/linuxserver/apprise-api:2.4.0@sha256:fbc9c4aca70317881f93d0424b833ba1a65fba9fdcdc38e7c7934efc15707632
     restart: unless-stopped
     environment:
       - PUID
