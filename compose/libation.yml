@@ -15,7 +15,7 @@ services:
           memory: 128M # Soft reservation, not preallocated RAM.
     cpu_shares: 256 # Lower relative priority under contention (default is 1024).
     container_name: libation
-    image: docker.io/rmcrackan/libation:14.3.1@sha256:0a210cdc74114389616c10309b5aa88a3dad7ec1a638c29a92cfa5a346970bd9
+    image: docker.io/rmcrackan/libation:14.3.2@sha256:a318820119595cfec1aa5c40afd7e2dd5b0d1a6eb79d24823b5a25103c1d41c0
     restart: "no" # The scheduler starts each run; do not loop after successful completion.
     tmpfs:
       - /config-internal:uid=$PUID,gid=$PGID,mode=0700,size=1m
