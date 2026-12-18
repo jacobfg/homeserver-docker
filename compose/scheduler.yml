@@ -1,7 +1,7 @@
 services:
   scheduler:
     container_name: scheduler
-    image: ghcr.io/jacobfg/container-scheduler:0.1.4@sha256:06fe8d5e54018d2ad0f146bbc8fe3f22b8f9508fdd0e2b1aaed5a673ed0c9c70
+    image: ghcr.io/jacobfg/container-scheduler:0.1.5@sha256:e5cc1b1b0492c4cf5ef37b20c282a58345c9fc61a711b05141661c78641c5635
     restart: unless-stopped
     user: '65532:65532'
     read_only: true
