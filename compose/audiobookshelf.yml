@@ -88,7 +88,7 @@ services:
 
   garmin_media_sidecar:
     container_name: garmin_media_sidecar
-    image: ghcr.io/jacobfg/audiobooksgreengarminsidecar:0.2.6@sha256:e8ec5ff07829b390978e325dd51fe86d8f71502c6679c94c688efcf1b2ccea02
+    image: ghcr.io/jacobfg/audiobooksgreengarminsidecar:0.2.7@sha256:4fae7f73eceecc8136690b45b2df82c1018269d6478c1238ec1d42d2eed67f36
     restart: unless-stopped
     user: $PUID:$PGID
     deploy:
