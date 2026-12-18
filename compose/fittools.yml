@@ -1,7 +1,7 @@
 services:
   fittools:
     container_name: fittools
-    image: ghcr.io/jacobfg/fittools:0.2.5@sha256:9398b41fce161a94b656149a37a2a2faf1d813103aef23f0688ed6ba040cb673
+    image: ghcr.io/jacobfg/fittools:0.2.6@sha256:11dadad6c35f3d8d3b05b99f0ecf6435367cee3470752b8a18948d948825ffad
     restart: unless-stopped
     user: $PUID:$PGID
     deploy:
