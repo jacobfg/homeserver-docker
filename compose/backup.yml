@@ -26,9 +26,18 @@ services:
       - $VOLUME_DIR/duplicacy/cache:/cache
       - $VOLUME_DIR:/source/docker/volumes:ro
       - /etc/docker/daemon.json:/source/etc/docker/daemon.json:ro
-    tmpfs:
-      # not ideal - downloads binary on each restart
-      - /config/bin:exec
+    # Lightwhale mounts /config noexec. Keep the CLI in the container's
+    # writable layer so it survives restarts until the container is recreated.
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        mkdir -p /opt/duplicacy-bin
+        if [ ! -L /config/bin ]; then
+          rm -rf /config/bin
+          ln -s /opt/duplicacy-bin /config/bin
+        fi
+        exec /usr/local/bin/init.sh
     networks:
       - t2_proxy
     labels:
