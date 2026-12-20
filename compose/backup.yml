@@ -26,6 +26,9 @@ services:
       - $VOLUME_DIR/duplicacy/cache:/cache
       - $VOLUME_DIR:/source/docker/volumes:ro
       - /etc/docker/daemon.json:/source/etc/docker/daemon.json:ro
+    tmpfs:
+      # not ideal - downloads binary on each restart
+      - /config/bin:exec
     networks:
       - t2_proxy
     labels:
