@@ -17,7 +17,7 @@ services:
         reservations:
           memory: 16M # Soft reservation, not preallocated RAM.
     cpu_shares: 1024 # Normal relative priority under contention, within the CPU ceiling.
-    image: docker.io/b4bz/homer:v26.12.2@sha256:177d4e61c5ca0353ae54557485b233fad00b06c5de3a25a1c09416f25e573c4a
+    image: docker.io/b4bz/homer:v26.12.3@sha256:8dfb24308e962e3fd0321d971103651263210ee591c85945bc05a9c755f65e92
     container_name: homer
     volumes:
       - $VOLUME_DIR/homer/assets/:/www/assets:ro
