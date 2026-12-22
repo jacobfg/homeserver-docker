@@ -15,7 +15,7 @@ services:
     cpu_shares: 256 # Lower relative priority under contention (default is 1024).
     container_name: duplicacy
     hostname: 4eb908d4f748 # for licensing
-    image: docker.io/saspus/duplicacy-web:v1.8.3@sha256:4817879d640acc80ad4a5d9643ae2fa4016a9edcedf7b3e284ecc106ba26d49e
+    image: docker.io/saspus/duplicacy-web:v1.8.3@sha256:051ba2146823f4af04c6a76a005bf8be6d117a6f12687e04f36efc7d79d4ff63
     environment:
       - TZ
       - USR_ID=0
